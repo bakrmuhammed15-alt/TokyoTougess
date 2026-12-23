@@ -1,0 +1,5 @@
+{"name":"tokyo-touge","version":"2.0.0","description":"JDM drift game","author":"me","main":"main.js",
+"scripts":{"web":"node -e \"require('fs').copyFileSync('node_modules/three/build/three.min.js','www/three.min.js')\"","start":"npm run web && electron .","dist":"npm run web && electron-builder --win portable --publish never"},
+"dependencies":{"three":"0.160.0"},
+"devDependencies":{"electron":"40.10.3","electron-builder":"24.13.3","@capacitor/core":"6.2.0","@capacitor/cli":"6.2.0","@capacitor/android":"6.2.0"},
+"build":{"appId":"local.tokyotouge","productName":"TokyoTouge","files":["main.js","www/**"],"win":{"signAndEditExecutable":false}}}
